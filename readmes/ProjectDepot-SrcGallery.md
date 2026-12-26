@@ -2,7 +2,7 @@
 
 > **Your GitHub Portfolio, On Autopilot.**
 
-![SrcGallery preview](/readme-images/srcgallery-preview-2.png)
+![SrcGallery preview](./srcgallery-preview-2.png)
 
 A zero-maintenance landing page that updates itself. Fork this repo, and it will automatically showcase your projects using GitHub Actions.
 
@@ -40,7 +40,7 @@ It's also used for [ProjectDepot.github.io](https://projectdepot.github.io/).
 
 There's always improvements to make, but we have a decent score already:
 
-![Lighthouse score for parsehex.github.io](/readme-images/lighthouse-score.png) -->
+![Lighthouse score for parsehex.github.io](./lighthouse-score.png) -->
 
 ## Documentation
 
